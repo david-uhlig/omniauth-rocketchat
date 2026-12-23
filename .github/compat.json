@@ -4,7 +4,7 @@
       "pkce": false,
       "no_pkce": true
     },
-    "8.5.6": {
+    "8.5.7": {
       "pkce": false,
       "no_pkce": true
     },
@@ -12,7 +12,7 @@
       "pkce": false,
       "no_pkce": true
     },
-    "8.6.5": {
+    "8.6.6": {
       "pkce": false,
       "no_pkce": true
     },
@@ -20,7 +20,7 @@
       "pkce": false,
       "no_pkce": true
     },
-    "8.7.3": {
+    "8.7.4": {
       "pkce": false,
       "no_pkce": true
     },
@@ -28,7 +28,7 @@
       "pkce": false,
       "no_pkce": true
     },
-    "8.8.3": {
+    "8.8.4": {
       "pkce": false,
       "no_pkce": true
     },
@@ -36,7 +36,7 @@
       "pkce": false,
       "no_pkce": true
     },
-    "8.9.2": {
+    "8.9.3": {
       "pkce": false,
       "no_pkce": true
     },
@@ -44,11 +44,15 @@
       "pkce": true,
       "no_pkce": true
     },
-    "9.0.1": {
+    "9.0.2": {
       "pkce": true,
       "no_pkce": true
     },
     "9.1.0": {
+      "pkce": true,
+      "no_pkce": true
+    },
+    "9.1.2": {
       "pkce": true,
       "no_pkce": true
     }
